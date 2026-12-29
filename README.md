@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/current-path-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/current-path-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/current-path-dark.svg">
   <img src="assets/current-path-light.svg" width="100%" alt="Aness Bgd — Circuit Bench / LED + PWM, with a resistor-and-LED current path">
 </picture>
